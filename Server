@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minecraft 1.12.2 Server Download</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #1a1a1a, #333);
+      color: #fff;
+      text-align: center;
+      padding: 50px;
+    }
+
+    h1 {
+      color: #ff6f61;
+    }
+
+    .button {
+      display: inline-block;
+      padding: 15px 30px;
+      margin: 20px;
+      background-color: #4CAF50;
+      color: white;
+      font-size: 18px;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+
+    .button:hover {
+      background-color: #45a049;
+    }
+
+    .instructions {
+      text-align: left;
+      max-width: 700px;
+      margin: 30px auto;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 20px;
+      border-radius: 15px;
+    }
+
+    code {
+      background: #222;
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Minecraft 1.12.2 Server Download</h1>
+  <p>Click below to download the official Minecraft 1.12.2 server jar file!</p>
+  
+  <a href="https://launcher.mojang.com/v1/objects/1b7d68a3c01f8aa54a2dbb9fa37aa24c6c80e5d4/server.jar" class="button" download>Download Server Jar</a>
+
+  <div class="instructions">
+    <h2>How to Run Your Server</h2>
+    <ol>
+      <li>Download the <strong>server.jar</strong> file above.</li>
+      <li>Create a new folder and place the <strong>server.jar</strong> inside it.</li>
+      <li>Open a text editor and create a file named <code>start.bat</code> (Windows) or <code>start.sh</code> (Mac/Linux) with this content:
+        <pre>java -Xmx1024M -Xms1024M -jar server.jar nogui</pre>
+      </li>
+      <li>Run <code>start.bat</code> or <code>start.sh</code> to start the server. The first run will create an <code>eula.txt</code> file.</li>
+      <li>Open <code>eula.txt</code> and change <code>false</code> to <code>true</code> to accept the EULA.</li>
+      <li>Run <code>start.bat</code> or <code>start.sh</code> again. Your server is now running!</li>
+    </ol>
+  </div>
+
+</body>
+</html>
